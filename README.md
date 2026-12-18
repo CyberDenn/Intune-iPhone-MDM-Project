@@ -62,7 +62,6 @@ Added **Microsoft Edge** as an iOS store app and assigned it as **Required**.
 **Apps > iOS/iPadOS > Create > iOS store app > Search the App Store > Assignments > Required**.
 After syncing, Edge installed on the iPhone and Intune showed it as **Installed**.
 
-![Edge assignment](screenshots/05-edge-assignment.png)
 ![Edge installed](MDM/DeployyApp.png)
 
 ### 7. Ran remote actions
