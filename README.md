@@ -2,7 +2,7 @@
 Hands-on Microsoft Intune lab: enrolling and managing an iPhone with compliance policies, Wi-Fi profiles, app deployment, and remote actions.
 
 
-# Intune iPhone MDM Lab
+# Intune iPhone MDM Project
 
 ## Overview
 In this lab I used **Microsoft Intune** to manage an iPhone 11 (iOS 18.7.1) the way an IT team would manage a company or BYOD phone. I enrolled the device, enforced a compliance policy, pushed a Wi-Fi profile, deployed an app, ran remote actions, and then offboarded the device.
