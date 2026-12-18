@@ -19,7 +19,7 @@ In this lab I used **Microsoft Intune** to manage an iPhone 11 (iOS 18.7.1) the 
 
 ### 1. Set up the tenant and test user
 Created a Microsoft tenant with the Intune trial, then added a test user in Entra ID and assigned an Intune license.
-![AddUser](MDM/AddUser.png)
+![AddUser](MDM/AddUserr.png)
 
 ![AddUser](MDM/PhoneEnrollment.png)
 
