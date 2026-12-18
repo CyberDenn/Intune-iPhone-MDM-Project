@@ -34,7 +34,7 @@ Installed **Company Portal**, signed in as the test user, completed the setup sc
 
 ![Device enrolled](MDM/iOSCompliancee3.png)
 
-(MDM/DeviceOverview.png)
+![Device Overview](MDM/DeviceOverview.png)
 
 ### 4. Created a compliance policy
 Policy name: **iOS Baseline - Lab**
@@ -42,15 +42,14 @@ Policy name: **iOS Baseline - Lab**
 - Requires a minimum OS version
 - Assigned to the test user/group
 
-(A passcode requirement was left off on purpose, because this is a shared test phone.)
 
-![Compliance policy](screenshots/03-compliance-policy.png)
+![Compliance policy](MDM/iOSCompliance2.png)
 
 ### 5. Configured a Wi-Fi profile
 Policy name: **iOS Wi-Fi - Lab**
 Template: iOS/iPadOS > Templates > Wi-Fi. Set the SSID, enabled auto-connect, and assigned it to the group. Status showed **Succeeded**. *(Network name and password are not included in this repo.)*
 
-![Wi-Fi profile](screenshots/04-wifi-profile.png)
+![Wi-Fi profile](MDM/WiFiConfig.png)
 
 ### 6. Deployed a managed app
 Added **Microsoft Edge** as an iOS store app and assigned it as **Required**.
@@ -58,7 +57,7 @@ Added **Microsoft Edge** as an iOS store app and assigned it as **Required**.
 After syncing, Edge installed on the iPhone and Intune showed it as **Installed**.
 
 ![Edge assignment](screenshots/05-edge-assignment.png)
-![Edge installed](screenshots/06-edge-installed.png)
+![Edge installed](MDM/DeployyApp.png)
 
 ### 7. Ran remote actions
 From the device page in Intune:
@@ -66,7 +65,7 @@ From the device page in Intune:
 - **Remote lock:** locked the phone from the admin center.
 - **Retire:** removed Intune management from the phone (see next section).
 
-![Sync status](screenshots/07-sync-status.png)
+![Sync status](MDM/SyncRetire.png)
 
 ### 8. Offboarding: Retire vs Wipe
 | Action | What it does | When IT uses it |
