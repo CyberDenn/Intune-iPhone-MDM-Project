@@ -27,8 +27,10 @@ Intune needs this certificate to communicate with Apple devices.
 **Devices > Enrollment > Apple > Apple MDM Push Certificate** > download the CSR > create the certificate on Apple's site > upload the .pem file in Intune. Status showed **Active**.
 
 
-
 ![Push certificate active](MDM/ApplePush.png)
+
+![Active](ApplePushActive.png)
+
 
 ### 3. Enrolled the iPhone
 Installed **Company Portal**, signed in as the test user, completed the setup screens, and installed the management profile in iPhone Settings. The device appeared in **Devices > iOS/iPadOS** and showed as **Compliant**.
