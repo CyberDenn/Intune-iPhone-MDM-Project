@@ -32,7 +32,9 @@ Intune needs this certificate to communicate with Apple devices.
 ### 3. Enrolled the iPhone
 Installed **Company Portal**, signed in as the test user, completed the setup screens, and installed the management profile in iPhone Settings. The device appeared in **Devices > iOS/iPadOS** and showed as **Compliant**.
 
-![Device enrolled](screenshots/02-device-enrolled.png)
+![Device enrolled](MDM/iOSCompliancee3.png)
+
+(MDM/DeviceOverview.png)
 
 ### 4. Created a compliance policy
 Policy name: **iOS Baseline - Lab**
