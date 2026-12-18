@@ -26,7 +26,6 @@ Created a Microsoft tenant with the Intune trial, then added a test user in Entr
 Intune needs this certificate to communicate with Apple devices.
 **Devices > Enrollment > Apple > Apple MDM Push Certificate** > download the CSR > create the certificate on Apple's site > upload the .pem file in Intune. Status showed **Active**.
 
-![Enrollment](MDM/ConfigureMDM.png)
 
 
 ![Push certificate active](MDM/ApplePush.png)
