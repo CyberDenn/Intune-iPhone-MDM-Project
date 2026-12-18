@@ -75,7 +75,7 @@ From the device page in Intune:
 
 I used **Retire only**. After it ran, the management profile was gone from **Settings > General > VPN & Device Management**, and personal data was untouched.
 
-![Profile removed](screenshots/08-profile-removed.png)
+![Profile removed](MDM/RetireiPhone.png)
 
 ## Issues I Ran Into
 - **App install stuck on "Pending":** Edge stayed Pending for a while. I unlocked the phone, made sure it was signed into the App Store, accepted the install prompt, and synced from both Company Portal and Intune. It then installed.
