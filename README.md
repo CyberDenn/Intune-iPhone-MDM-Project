@@ -20,7 +20,7 @@ In this lab I used **Microsoft Intune** to manage an iPhone 11 (iOS 18.7.1) the 
 
 ### 1. Set up the tenant and test user
 Created a Microsoft tenant with the Intune trial, then added a test user in Entra ID and assigned an Intune license.
-![AddUser](MDM/ApplePush.png)
+![AddUser](MDM/AddUser.png)
 
 ### 2. Added the Apple MDM Push Certificate
 Intune needs this certificate to communicate with Apple devices.
@@ -28,7 +28,8 @@ Intune needs this certificate to communicate with Apple devices.
 
 ![Enrollment](MDM/ConfigureMDM.png)
 
-![Push certificate active](MDM/ApplePushCert.png)
+
+![Push certificate active](MDM/ApplePush.png)
 
 ### 3. Enrolled the iPhone
 Installed **Company Portal**, signed in as the test user, completed the setup screens, and installed the management profile in iPhone Settings. The device appeared in **Devices > iOS/iPadOS** and showed as **Compliant**.
