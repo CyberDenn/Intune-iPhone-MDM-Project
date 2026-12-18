@@ -30,14 +30,14 @@ Intune needs this certificate to communicate with Apple devices.
 ![Push certificate active](MDM/ApplePush.png)
 
 
-![Active](MDM/ApplePushActive.png)
+![Active](MDM/ApplePushActivee.png)
 
 
 ### 3. Enrolled the iPhone
 Installed **Company Portal**, signed in as the test user, completed the setup screens, and installed the management profile in iPhone Settings. The device appeared in **Devices > iOS/iPadOS** and showed as **Compliant**.
 ![MobileEnrollment](MDM/IMG6880.png)
 
-![Device enrolled](MDM/PhoneEnrollment2.png)
+![Device enrolled](MDM/PhoneEnrollmentt.png)
 
 ![Device Overview](MDM/DeviceOverview.png)
 
