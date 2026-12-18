@@ -61,7 +61,7 @@ After syncing, Edge installed on the iPhone and Intune showed it as **Installed*
 
 ### 7. Ran remote actions
 From the device page in Intune:
-- **Sync:** pushed new policies and apps to the phone right away. Sync status showed Policies: 2 of 2 succeeded and Applications: 1 offered.
+- **Sync:** pushed new policies and apps to the phone right away. Sync status showed Policies: 4 of 4 succeeded and Applications: 2 offered.
 - **Remote lock:** locked the phone from the admin center.
 - **Retire:** removed Intune management from the phone (see next section).
 
