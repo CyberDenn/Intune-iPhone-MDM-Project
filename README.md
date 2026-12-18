@@ -29,7 +29,8 @@ Intune needs this certificate to communicate with Apple devices.
 
 ![Push certificate active](MDM/ApplePush.png)
 
-![Active](ApplePushActive.png)
+
+![Active](MDM/ApplePushActive.png)
 
 
 ### 3. Enrolled the iPhone
